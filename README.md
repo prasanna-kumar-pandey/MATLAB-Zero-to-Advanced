@@ -1,5 +1,3 @@
-![MATLAB course banner](images/banner.png)
-
 # 🧮 MATLAB: Zero to Advanced (Day-wise)
 
 A complete **day-by-day** MATLAB course for students and engineers. You start with the **Command Window and simple arithmetic**, then learn arrays, plotting, programming, functions, polynomials and curve fitting, numerical methods, 3-D plots, **Symbolic Math** and **Simulink**, and finally move on to signal processing, control systems, image processing, machine learning, OOP and GUIs.
@@ -41,8 +39,6 @@ Every example was run automatically in **GNU Octave** (with the `symbolic`, `sig
 
 ## 🎯 Phases
 
-![How the days are spread across topics](images/roadmap.png)
-
 | Phase | What you learn |
 |-------|----------------|
 | **Getting Started** | Installation, the desktop, Command Window, arithmetic, display formats, math functions, variables, scripts, help and errors |
@@ -64,7 +60,7 @@ Every example was run automatically in **GNU Octave** (with the `symbolic`, `sig
 
 **Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110)
 
-Also by the author: [Python-Zero-to-Ultra-Advanced](https://github.com/prasanna6110/Python-Zero-to-Ultra-Advanced) · [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced)
+Also by the author: [Python-Zero-to-Advanced](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced)
 
 If this course helps you, please ⭐ star the repo and share it!
 
