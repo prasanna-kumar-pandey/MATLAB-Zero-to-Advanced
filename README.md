@@ -1,3 +1,5 @@
+![MATLAB course banner](images/banner.png)
+
 # 🧮 MATLAB: Zero to Advanced (Day-wise)
 
 A complete **day-by-day** MATLAB course for students and engineers. You start with the **Command Window and simple arithmetic**, then learn arrays, plotting, programming, functions, polynomials and curve fitting, numerical methods, 3-D plots, **Symbolic Math** and **Simulink**, and finally move on to signal processing, control systems, image processing, machine learning, OOP and GUIs.
@@ -38,6 +40,8 @@ Every day folder has:
 Every example was run automatically in **GNU Octave** (with the `symbolic`, `signal`, `control`, `statistics` and `optim` packages). A few examples use features that only exist in MATLAB (tables, string arrays, `datetime`, Simulink, App Designer, some toolbox functions). They are marked with `% MATLAB-ONLY` on their first line.
 
 ## 🎯 Phases
+
+![How the days are spread across topics](images/roadmap.png)
 
 | Phase | What you learn |
 |-------|----------------|
