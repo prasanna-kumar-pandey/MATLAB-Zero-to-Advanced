@@ -1,3 +1,5 @@
+![MATLAB course cover: a sinc surface drawn with 107 lines](images/cover.png)
+
 # 🧮 MATLAB: Zero to Advanced (Day-wise)
 
 A complete **day-by-day** MATLAB course for students and engineers. You start with the **Command Window and simple arithmetic**, then learn arrays, plotting, programming, functions, polynomials and curve fitting, numerical methods, 3-D plots, **Symbolic Math** and **Simulink**, and finally move on to signal processing, control systems, image processing, machine learning, OOP and GUIs.
@@ -58,9 +60,9 @@ Every example was run automatically in **GNU Octave** (with the `symbolic`, `sig
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110)
+**Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
-Also by the author: [Python-Zero-to-Advanced](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced)
+More from me: [Python](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine Learning](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [SQL](https://github.com/prasanna6110/SQL-Zero-to-Advanced) · [C](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) · [C++](https://github.com/prasanna6110/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna6110/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna6110/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna6110/AgentML-Studio)
 
 If this course helps you, please ⭐ star the repo and share it!
 
