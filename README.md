@@ -29,7 +29,7 @@ Every day folder has:
 1. Get MATLAB: use your college's **Campus-Wide licence**, **MATLAB Online** (in the browser), or the free **GNU Octave**.
 2. Download the course:
    ```bash
-   git clone https://github.com/prasanna6110/MATLAB-Zero-to-Advanced.git
+   git clone https://github.com/prasanna-kumar-pandey/MATLAB-Zero-to-Advanced.git
    ```
    (or click **Code → Download ZIP** on GitHub).
 3. Start at **[Day 001](Day-001-What-is-MATLAB-Installation-and-the-MATLAB-Desktop/README.md)** and go in order.
@@ -60,9 +60,9 @@ Every example was run automatically in **GNU Octave** (with the `symbolic`, `sig
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
+**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna-kumar-pandey](https://github.com/prasanna-kumar-pandey) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
-More from me: [Python](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine Learning](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [SQL](https://github.com/prasanna6110/SQL-Zero-to-Advanced) · [C](https://github.com/prasanna6110/C-Programming-Zero-to-Advanced) · [C++](https://github.com/prasanna6110/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna6110/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna6110/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna6110/AgentML-Studio)
+More from me: [Python](https://github.com/prasanna-kumar-pandey/Python-Zero-to-Advanced) · [Machine Learning](https://github.com/prasanna-kumar-pandey/Machine-Learning-Zero-to-Advanced) · [SQL](https://github.com/prasanna-kumar-pandey/SQL-Zero-to-Advanced) · [C](https://github.com/prasanna-kumar-pandey/C-Programming-Zero-to-Advanced) · [C++](https://github.com/prasanna-kumar-pandey/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna-kumar-pandey/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna-kumar-pandey/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna-kumar-pandey/AgentML-Studio)
 
 If this course helps you, please ⭐ star the repo and share it!
 
@@ -275,4 +275,4 @@ _Signal processing, control systems, image processing, statistics, machine learn
 
 ---
 
-Made with ❤️ by **Prasanna Kumar Pandey** · [github.com/prasanna6110](https://github.com/prasanna6110)
+Made with ❤️ by **Prasanna Kumar Pandey** · [github.com/prasanna-kumar-pandey](https://github.com/prasanna-kumar-pandey)
